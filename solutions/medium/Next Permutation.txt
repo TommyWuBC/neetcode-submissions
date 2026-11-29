@@ -1,0 +1,6 @@
+// Title: Next Permutation
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/next-permutation/
+
+c
