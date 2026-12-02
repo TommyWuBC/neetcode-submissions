@@ -1,0 +1,6 @@
+// Title: Maximal Square
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/maximal-square/
+
+c
