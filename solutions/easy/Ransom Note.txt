@@ -1,0 +1,6 @@
+// Title: Ransom Note
+            // Difficulty: Easy
+            // Language: Python3
+            // Link: https://leetcode.com/problems/ransom-note/
+
+c
