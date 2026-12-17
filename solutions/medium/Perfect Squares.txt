@@ -1,0 +1,6 @@
+// Title: Perfect Squares
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/perfect-squares/
+
+c
