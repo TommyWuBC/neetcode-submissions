@@ -1,0 +1,6 @@
+// Title: Partition List
+            // Difficulty: Medium
+            // Language: Python3
+            // Link: https://leetcode.com/problems/partition-list/
+
+#
